@@ -1,0 +1,7 @@
+[1] IDC (2026, Nov 5). Higher Energy Costs Will Push Telecom Operators to Raise Prices, Lifting Global Services Revenue to $1.585 Trillion in 2026. https://www.idc.com/resource-center/press-releases/higher-energy-costs-will-push-telecom-operators-to-raise-prices-lifting-global-services-revenue-to-1-585-trillion-in-2026-according-to-idc/
+[2] Grand View Research (2026, Mar). Telecom Services Market Size, Share & Growth Report, 2033. https://www.grandviewresearch.com/industry-analysis/global-telecom-services-market
+[3] Customer Churn in Mobile Markets: A Comparison of Techniques. arXiv:1607.07792. https://arxiv.org/pdf/1607.07792
+[4] TM Forum (via telecoms.com). Churn is breaking the telecoms market: here's how to fix it. https://www.telecoms.com/oss-bss-cx/churn-is-breaking-the-telecoms-market-here-s-how-to-fix-it
+[5] STL Partners. Telco economics: The price of loyalty. https://stlpartners.com/?p=68267
+[6] Chen, T. & Guestrin, C. (2016). XGBoost: A Scalable Tree Boosting System. KDD '16. https://doi.org/10.1145/2939672.2939785
+[7] Generative AI used: Claude (Anthropic). Chat history URL: [PASTE YOUR CHAT URL HERE]
